@@ -1,0 +1,7 @@
+build/
+*.vspack
+*.sav
+*.sav.*
+log*.txt
+sdcard/App/VSDemake/vsdemake
+sdcard/App/VSDemake/icon.png

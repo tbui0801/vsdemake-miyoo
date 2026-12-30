@@ -1,0 +1,5 @@
+{
+  "label": "Vampire Survivors Demake",
+  "launch": "launch.sh",
+  "description": "MENU saves and exits, START pauses"
+}
