@@ -8,6 +8,14 @@ no ready-made game data and no downloads of either.
 
 Not affiliated with or endorsed by poncle. Please [buy the full game](https://store.steampowered.com/app/1794680/).
 
+## Disclaimers
+
+- Unofficial fan project, not affiliated with or endorsed by poncle.
+- Owning the game and building the data yourself is **not** permission from poncle.
+- The original vsdemake author released it for Xbox 360 only, so as not to compete with the game
+  where poncle sells it. This Miyoo port is not theirs, and they don't support it.
+- No warranty. Use it at your own risk.
+
 ## AI usage
 
 This port was made with AI: Claude (Anthropic), through Claude Code, wrote the port code and this README
