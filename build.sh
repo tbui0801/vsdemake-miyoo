@@ -2,7 +2,8 @@
 # Builds the Miyoo game (ARM, glibc 2.28: libpadsp.so must be able to preload) and a Windows copy for screenshots.
 set -e
 cd "$(dirname "$0")"
-ZIG=${ZIG:-$(ls -d "$LOCALAPPDATA"/Programs/zig-*/zig.exe | tail -1)}
+ZIG=${ZIG:-$(command -v zig || ls -d "$LOCALAPPDATA"/Programs/zig-*/zig.exe 2>/dev/null | tail -1)}
+[ -n "$ZIG" ] || { echo "Zig is missing: get it from https://ziglang.org"; exit 1; }
 SRC="$(ls src/core/*.c src/game/*.c) src/main.c src/platform/miyoo/vs_platform_miyoo.c"
 mkdir -p build
 "$ZIG" cc -target arm-linux-gnueabihf.2.28 -mcpu=cortex_a7 -O3 -ffast-math -fno-sanitize=all -std=gnu99 -w -s -Isrc $SRC -lm -lpthread -o build/vsdemake & A=$!
